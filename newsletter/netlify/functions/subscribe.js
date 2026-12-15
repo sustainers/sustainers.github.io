@@ -30,7 +30,7 @@ exports.handler = async (event) => {
             from: `SustainOSS organizers <${REPLY_TO}>`,
             to: email,
             'h:Reply-To': REPLY_TO,
-            subject: `Confirm your subscription to ${newsletter.name}'s newsletter :D`,
+            subject: `Confirm your subscription to ${newsletter.name} :D`,
             text: `Hi,\n\nSomeone (hopefully you! and all your maintainer friends!), asked to get ${newsletter.name} by email at sustainoss.org.\n\nTo confirm that this is something you actually want and not something you'd hate, open this link and press the button:\n\n${link}\n\nIf this wasn't you, ignore this email and nothing will happen (hooray!). You can also reply to it with any questions.\n\nThanks,\nRichard and the SustainOSS organizers\nhttps://sustainoss.org\n`,
             'o:tracking': 'no',
         });
