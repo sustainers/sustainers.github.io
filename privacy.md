@@ -32,9 +32,9 @@ for the following purposes and using the following services:
 
 ### Forms
 
-* TinyLetter/MailChimp _(Newsletter)_
-    * Personal Data: Cookies and various types of Data as specified in the
-      [privacy policy](https://mailchimp.com/legal/privacy/) of the service
+* Mailgun _(Newsletter)_
+    * Personal Data: Email address, as specified in the
+      [privacy policy](https://www.mailgun.com/legal/privacy-policy/) of the service
 * Google Forms _(Contact Us, Child Care RSVP, & Sponsorship Application)_
     * Personal Data: Cookies and various types of Data as specified in the
       [privacy policy](https://policies.google.com/privacy) of the service

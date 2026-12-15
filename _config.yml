@@ -41,6 +41,7 @@ exclude:
   - Gemfile.lock
   - LICENSE
   - netlify.toml
+  - newsletter/
   - package.json
   - package-lock.json
   - README.md
