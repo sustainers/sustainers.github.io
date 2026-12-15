@@ -27,11 +27,11 @@ exports.handler = async (event) => {
         const link = `${functionsUrl()}/.netlify/functions/confirm?${query}`;
 
         await mailgun(`${DOMAIN}/messages`, {
-            from: `SustainOSS organizers <${newsletter.list}>`,
+            from: `SustainOSS organizers <${REPLY_TO}>`,
             to: email,
             'h:Reply-To': REPLY_TO,
             subject: `Confirm your subscription to ${newsletter.name}`,
-            text: `Someone, hopefully you, asked to get ${newsletter.name} by email.\n\nTo confirm, open this link and press the button:\n\n${link}\n\nIf this wasn't you, ignore this email and nothing will happen.\n`,
+            text: `Hi,\n\nSomeone, hopefully you, asked to get ${newsletter.name} by email at sustainoss.org.\n\nTo confirm, open this link and press the button:\n\n${link}\n\nIf this wasn't you, ignore this email and nothing will happen. You can also reply to it with any questions.\n\nThanks,\nThe SustainOSS organizers\nhttps://sustainoss.org\n`,
             'o:tracking': 'no',
         });
     } catch (error) {
