@@ -8,11 +8,12 @@ The main site is on GitHub Pages, so these functions run on their own Netlify si
 
 ## Setup
 
-- Create a Netlify site from this repo with base directory `newsletter`.
-- Set the site URL to `sustainoss-newsletter.netlify.app`, or update the form action in `_includes/home/newsletter.html` and the fallback in `netlify/lib/newsletter.js`.
-- Environment variables: `MAILGUN_API_KEY` and `CONFIRM_SECRET` (a long random string).
-- In Mailgun, the sending domain is `sustainoss.org` and the lists are `sustain-mailing@`, `podcast-mailing@` and `lets-talk-docs-mailing@sustainoss.org`.
-- Newsletters are defined in `NEWSLETTERS` in `netlify/lib/newsletter.js`. A form picks one with a hidden `newsletter` field (`main` by default). To add another, add an entry and create its list.
+* Create a Netlify site from this repo with base directory `newsletter`.
+* Set the site URL to `sustainoss-newsletter.netlify.app`, or update the form action in `_includes/home/newsletter.html` and the fallback in `netlify/lib/newsletter.js`.
+* Environment variables: `MAILGUN_API_KEY` and `CONFIRM_SECRET` (a long random string).
+* In Mailgun, the sending domain is `sustainoss.org` and the lists are `sustain-mailing@`, `podcast-mailing@` and `lets-talk-docs-mailing@sustainoss.org`.
+* Newsletters are defined in `NEWSLETTERS` in `netlify/lib/newsletter.js`. A form picks one with a hidden `newsletter` field (`main` by default). To add another, add an entry and create its list.
+* Edit the constants at the top of `netlify/lib/newsletter.js` to change the list, sender or wording.
 
 ## Podcast newsletter form
 
@@ -29,4 +30,3 @@ The main site is on GitHub Pages, so these functions run on their own Netlify si
 ```
 
 Also remove the `mcjs` Mailchimp script from the Fireside page head if it can be edited.
-- Edit the constants at the top of `netlify/lib/newsletter.js` to change the list, sender or wording.
